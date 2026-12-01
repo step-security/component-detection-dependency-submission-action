@@ -1,0 +1,18 @@
+# Root package-lock.json: every flagged package is a dev dependency (jest / ts-jest /
+# eslint tooling). None is bundled into dist/ and none runs inside the published action.
+
+[[IgnoredVulns]]
+id = "GHSA-ghv9-86vm-4v8m"
+reason = "cross-spawn is a dev-only transitive dependency (jest); not bundled in dist"
+
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+reason = "glob 10.x is a dev-only transitive dependency (jest tooling); not bundled in dist"
+
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+reason = "glob 13.x is a dev-only transitive dependency (eslint tooling); not bundled in dist"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "minimatch is a dev-only transitive dependency (jest/eslint tooling); not bundled in dist"
