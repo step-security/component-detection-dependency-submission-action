@@ -28,7 +28,7 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "@github/dependency-submission-toolkit": "^3.0.0",
+    "@github/dependency-submission-toolkit": "^3.0.1",
     "axios": "^1.21.1",
     "dotenv": "^18.0.9",
     "octokit": "^5.0.5",
